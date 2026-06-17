@@ -1,0 +1,4 @@
+@EndUserText.label: 'Order Items Service'
+define service ZUI_ORDER_ITEMS {
+  expose ZC_ORDER_ITEMS as OrderItems;
+}

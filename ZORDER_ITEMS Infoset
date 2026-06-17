@@ -1,0 +1,1256 @@
+>QUERY_OBJECT_FILE
+TTAUF
+VS            ZORDER_ITEMS                          R
+*TAUF
+BS            ZORDER_ITEMS                          R
+TDBBS
+VZORDER_ITEMS            ICM
+VZORDER_ITEMS            ZSALES
+*DBBS
+NHEADSG
+VZORDER_ITEMS            J                    VBAK                           00001        X                                                                                                         GXXJNOVELLAS   20150108JNOVELLAS   20251202082555            019.00                                                             X  X
+TCLOGSG
+V20251202JNOVELLAS
+V20250815JNOVELLAS
+V20250813JNOVELLAS
+V20250811JNOVELLAS
+V20250805JNOVELLAS
+V20241220JNOVELLAS
+V20241219VKUMAR
+V20241209JNOVELLAS
+V20241125JNOVELLAS
+V20240705JNOVELLAS
+V20230509JNOVELLAS
+V20230424JNOVELLAS
+V20230421JNOVELLAS
+V20230331FFJNOVELLAS
+V20230316FFJNOVELLAS
+V20221108JNOVELLAS
+V20220816JNOVELLAS
+V20220630THADWALKER
+V20220323JNOVELLAS
+V20201021JNOVELLAS
+V20201006JNOVELLAS
+V20200804JNOVELLAS
+V20200803JNOVELLAS
+V20200731JNOVELLAS
+V20200629JNOVELLAS
+V20200330FFJNOVELLAS
+V20200324JNOVELLAS
+V20200316JNOVELLAS
+V20191219JNOVELLAS
+*CLOGSG
+TDBSA
+V0100003
+V0200025
+V9900288
+*DBSA
+TDBOB
+*DBOB
+TDBOS
+*DBOS
+TDBIF
+VTEXT_IDENTIFIER               CL_TEXT_IDENTIFIER
+VTABLE_ACCESS_AUTHORITY        CL_QUERY_TAB_ACCESS_AUTHORITY
+VDDIC_ACCESS                   CL_QUERY_DDIC_ACCESS
+*DBIF
+TDBSF
+V01VBKD                          VBKD-KDGRP                                                            002970029800000C00200      VBAK                          TEXT_VBKD_KDGRP                                                       00001
+V01VBAK                          TEXT_VBKD_KDGRP                                                       002990030000000C02000F    X                                                                                                    00002
+V01KNA1                          KNA1-CHAIN_NO                                                         002950029600000N01000                                                                                                          00003
+V01VBAK                          VBAK-BSARK                                                            002780027900000C00400      VBAK                          TEXT_VBAK_BSARK                                                       00004
+V01VBAK                          TEXT_VBAK_BSARK                                                       002800028100000C02000F    X                                                                                                    00005
+V01VBAK                          VBAK-BSTZD                                                            002760027700000C00400                                                                                                          00006
+V01KNA1                          KNA1-COUNC                                                            002530025400000C00300      VBAK                          TEXT_KNA1_COUNC                                                       00007
+V01VBAK                          TEXT_KNA1_COUNC                                                       002550025600000C02000F    X                                                                                                    00008
+V01VBAK                          VBAK-VSBED                                                            002340023500000C00200      VBAK                          TEXT_VBAK_VSBED                                                       00009
+V01VBAK                          TEXT_VBAK_VSBED                                                       002360023700000C02000F    X                                                                                                    00010
+V01VBAK                          PACOMMENTS                                                            002320023300000C04000F                                                                                                         00011
+V01VBAK                          VBAK-FAKSK                                                            002280022900000C00200      VBAK                          TEXT_VBAK_FAKSK                                                       00012
+V01VBAK                          TEXT_VBAK_FAKSK                                                       002300023100000C02000F    X                                                                                                    00013
+V01VBAK                          ZSAM_REQ_NAME                                                         002260022700000C03500F                                                                                                         00014
+V01VBAK                          ZSAM_REQ                                                              002240022500000C01000F                                                                                                         00015
+V01KNA1                          KNA1-PSTLZ                                                            002220022300000C01000                                                                                                          00016
+V01VBAK                          BILLTO                                                                001940019500000C01000F                                                                                                         00017
+V01VBAK                          YOURREF                                                               001880018900000C01200F                                                                                                         00018
+V01KNA1                          KNA1-KTOKD                                                            001840018500000C00400      VBAK                          TEXT_KNA1_KTOKD                                                       00019
+V01VBAK                          TEXT_KNA1_KTOKD                                                       001860018700000C03000F    X                                                                                                    00020
+V01VBAK                          CUSTGRP                                                               001820018300000C00200F                                                                                                         00021
+V01KNA1                          KNA1-ORT01                                                            001760017700000C03500                                                                                                          00022
+V01VBAK                          VBAK-LIFSK                                                            001650016600000C00200      VBAK                          TEXT_VBAK_LIFSK                                                       00023
+V01VBAK                          TEXT_VBAK_LIFSK                                                       001670016800000C02000F    X                                                                                                    00024
+V01VBAK                          VBAK-VKORG                                                            001510015200000C00400      VBAK                          TEXT_VBAK_VKORG                                                       00025
+V01VBAK                          TEXT_VBAK_VKORG                                                       001530015400000C02000F    X                                                                                                    00026
+V01VBAK                          SALESOFF                                                              001450014600000C02000F                                                                                                         00027
+V01VBAK                          VBAK-VKBUR                                                            001430014400000C00400                                                                                                          00028
+V01VBAK                          VBAK-ZZROUTE_STOP                                                     001150011600000C00400                                                                                                          00029
+V01VBAK                          VBAK-VTWEG                                                            001020010300000C00200                                                                                                          00030
+V01VBAK                          VBAK-ERNAM                                                            001000010100000C01200                                                                                                          00031
+V01VBAK                          VBAK-ZZROUTE_KEG                                                      000930009400000C00600                                                                                                          00032
+V01VBAK                          VBAK-ZZROUTE                                                          000890009000000C00600      VBAK                          TEXT_VBAK_ZZROUTE                                                     00033
+V01VBAK                          TEXT_VBAK_ZZROUTE                                                     000910009200000C04000F    X                                                                                                    00034
+V01VBAK                          VBAK-VDATU                                                            000870008800000D01000                                                                                                          00035
+V01VBAK                          VBAK-VGBEL                                                            000800008100000C01000                                                                                                          00036
+V01VBAK                          VBAK-NETWR                                                            000580005900000P02102 F                                                                                                        00037
+V01VBAK                          VBAK-ERZET                                                            000660006700000T00800                                                                                                          00038
+V01VBAK                          VBAK-KUNNR                                                            000210002200000C01000      VBAK                          TEXT_VBAK_KUNNR                                                       00039
+V01VBAK                          TEXT_VBAK_KUNNR                                                       000230002400000C03500F    X                                                                                                    00040
+V01VBAK                          VBAK-BSTNK                                                            000190002000000C02000                                                                                                          00041
+V01VBAK                          VBAK-AUGRU                                                            000150001600000C00300      VBAK                          TEXT_VBAK_AUGRU                                                       00042
+V01VBAK                          TEXT_VBAK_AUGRU                                                       000170001800000C04000F    X                                                                                                    00043
+V01VBAK                          VBAK-AUART                                                            000110001200000C00400      VBAK                          TEXT_VBAK_AUART                                                       00044
+V01VBAK                          TEXT_VBAK_AUART                                                       000130001400000C02000F    X                                                                                                    00045
+V01VBAK                          VBAK-AUDAT                                                            000090001000000D01000                                                                                                          00046
+V01VBAK                          VBAK-ERDAT                                                            000070000800000D01000                                                                                                          00047
+V01VBAK                          VBAK-VBELN                                                            000040000500000C01000                                                                                                          00048
+V02VBAP                          VBAP-WAVWR                                                            002860028700000P01802 F                                                                                                        00049
+V02VBAK                          ATP_QTY                                                               002820028300000P01903FM                                                                                                        00050
+V02VBAK                          ZSPL                                                                  002740027500000P01802FF                                                                                                        00051
+V02VBAK                          PO_QTY                                                                002700027100000P01703FM                                                                                                        00052
+V02VBAK                          OPEN_PO_ITM                                                           002680026900000N00500F                                                                                                         00053
+V02VBAK                          OPEN_PO                                                               002660026700000C01000F                                                                                                         00054
+V02VBAK                          BUYERNAME                                                             002640026500000C01800F                                                                                                         00055
+V02VBAK                          BUYERID                                                               002620026300000C00300F                                                                                                         00056
+V02MARC                          MARC-MAABC                                                            002580025900000C00100      VBAK                          TEXT_MARC_MAABC                                                       00057
+V02VBAK                          TEXT_MARC_MAABC                                                       002600026100000C03000F    X                                                                                                    00058
+V02VBAP                          VBAP-WERKS                                                            002490025000000C00400      VBAK                          TEXT_VBAP_WERKS                                                       00059
+V02VBAK                          TEXT_VBAP_WERKS                                                       002510025200000C03000F    X                                                                                                    00060
+V02VBAK                          BRAND                                                                 002420024300000C01800F                                                                                                         00061
+V02VBAK                          BRANDNAME                                                             002440024500000C04000F                                                                                                         00062
+V02VBAK                          SIZE                                                                  002400024100000C07000F                                                                                                         00063
+V02VBAP                          VBAP-ZMENG                                                            002380023900000P01703 M                                                                                                        00064
+V02VBAK                          ZCOST_SIGN                                                            002200022100000P01802FF                                                                                                        00065
+V02VBAK                          ZMARGIN                                                               002180021900000P02102FF                                                                                                        00066
+V02VBAK                          ZQTY_SIGN                                                             002160021700000P01903FM                                                                                                        00067
+V02VBAK                          ZNET_SIG                                                              002140021500000P02102FF                                                                                                        00068
+V02VBAK                          ITEMREQDATE                                                           002120021300000D01000F                                                                                                         00069
+V02VBAK                          VENDOR_NAME                                                           002100021100000C03500F                                                                                                         00070
+V02VBAP                          VBAP-ZZQUAL_GDLSFX                                                    002080020900000C00200                                                                                                          00071
+V02VBAP                          VBAP-ZZIRM_LEG_DEAL                                                   002060020700000C00300                                                                                                          00072
+V02VBAP                          VBAP-ZZIRM_GDLSFX                                                     002040020500000C00300                                                                                                          00073
+V02VBAP                          VBAP-KNUMA_AG                                                         002000020100000C01000      VBAK                          TEXT_VBAP_KNUMA_AG                                                    00074
+V02VBAK                          TEXT_VBAP_KNUMA_AG                                                    002020020300000C04000F    X                                                                                                    00075
+V02VBAP                          VBAP-ZZKNUMA_REQ                                                      001980019900000C02000                                                                                                          00076
+V02VBAP                          VBAP-ARKTX                                                            001960019700000C04000                                                                                                          00077
+V02VBAP                          VBAP-KDMAT                                                            001920019300000C03500                                                                                                          00078
+V02VBAK                          ZFAD                                                                  001900019100000P01802FF                                                                                                        00079
+V02VBAP                          VBAP-ZZPER_DISCOUNT                                                   001690017000000C00300      VBAK                          TEXT_VBAP_ZZPER_DISCOUNT                                              00080
+V02VBAK                          TEXT_VBAP_ZZPER_DISCOUNT                                              001710017200000C06000F    X                                                                                                    00081
+V02VBAP                          VBAP-EAN11                                                            001630016400000C01800                                                                                                          00082
+V02VBAP                          VBAP-VKAUS                                                            001590016000000C00300      VBAK                          TEXT_VBAP_VKAUS                                                       00083
+V02VBAK                          TEXT_VBAP_VKAUS                                                       001610016200000C02000F    X                                                                                                    00084
+V02VBAK                          SLDATE                                                                001570015800000D01000F                                                                                                         00085
+V02VBAK                          ZCOM                                                                  001550015600000P01802FF                                                                                                        00086
+V02VBAP                          VBAP-PROVG                                                            001470014800000C00200      VBAK                          TEXT_VBAP_PROVG                                                       00087
+V02VBAK                          TEXT_VBAP_PROVG                                                       001490015000000C02000F    X                                                                                                    00088
+V02VBAK                          CASE_QTY                                                              001390014000000P01703FM                                                                                                        00089
+V02VBAK                          PCNAME                                                                001370013800000C02000F                                                                                                         00090
+V02VBAK                          POITEM_DESC                                                           001350013600000C02000F                                                                                                         00091
+V02VBAP                          VBAP-PRCTR                                                            001330013400000C01000                                                                                                          00092
+V02VBAK                          CONF_DATE                                                             001310013200000D01000F                                                                                                         00093
+V02VBAK                          SPECIAL                                                               001290013000000C04000F                                                                                                         00094
+V02VBAK                          DRIVERS                                                               001270012800000C04000F                                                                                                         00095
+V02VBAK                          VENDOR                                                                001250012600000C01000F                                                                                                         00096
+V02VBAP                          VBAP-POSEX                                                            001230012400000C00600                                                                                                          00097
+V02VBAK                          VBAK-ABRVW                                                            001110011200000C00300      VBAK                          TEXT_VBAK_ABRVW                                                       00098
+V02VBAK                          TEXT_VBAK_ABRVW                                                       001130011400000C02000F    X                                                                                                    00099
+V02VBUP                          VBUP-LFSTA                                                            001070010800000C00100      VBAK                          TEXT_VBUP_LFSTA                                                       00100
+V02VBAK                          TEXT_VBUP_LFSTA                                                       001090011000000C06000F    X                                                                                                    00101
+V02VBAK                          VBAK-SPART                                                            001040010500000C00200                                                                                                          00102
+V02VBAP                          VBAP-ROUTE                                                            000950009600000C00600      VBAK                          TEXT_VBAP_ROUTE                                                       00103
+V02VBAK                          TEXT_VBAP_ROUTE                                                       000970009800000C04000F    X                                                                                                    00104
+V02VBAP                          VBAP-MWSBP                                                            000820008300000P01802 F                                                                                                        00105
+V02VBAP                          VBAP-VGPOS                                                            000780007900000N00600                                                                                                          00106
+V02VBAP                          VBAP-VGBEL                                                            000760007700000C01000                                                                                                          00107
+V02VBAP                          VBAP-UEPOS                                                            000740007500000N00600                                                                                                          00108
+V02VBAP                          VBAP-NETWR                                                            000720007300000P02102 F                                                                                                        00109
+V02VBAK                          ZSNAME                                                                000700007100000C03500F                                                                                                         00110
+V02VBAK                          ZSITEMREP                                                             000680006900000C01000F                                                                                                         00111
+V02VBAP                          VBAP-PSTYV                                                            000620006300000C00400      VBAK                          TEXT_VBAP_PSTYV                                                       00112
+V02VBAK                          TEXT_VBAP_PSTYV                                                       000640006500000C02000F    X                                                                                                    00113
+V02VBAK                          ZP34                                                                  000480004900000P01802FF                                                                                                        00114
+V02VBAP                          VBAP-KWMENG                                                           000460004700000P01903 M                                                                                                        00115
+V02VBAP                          VBAP-KZWI2                                                            000440004500000P01802 F                                                                                                        00116
+V02VBAP                          VBAP-ABGRU                                                            000400004100000C00200      VBAK                          TEXT_VBAP_ABGRU                                                       00117
+V02VBAK                          TEXT_VBAP_ABGRU                                                       000420004300000C04000F    X                                                                                                    00118
+V02VBAP                          VBAP-PRODH                                                            000360003700000C01800      VBAK                          TEXT_VBAP_PRODH                                                       00119
+V02VBAK                          TEXT_VBAP_PRODH                                                       000380003900000C04000F    X                                                                                                    00120
+V02VBAP                          VBAP-MATKL                                                            000320003300000C00900      VBAK                          TEXT_VBAP_MATKL                                                       00121
+V02VBAK                          TEXT_VBAP_MATKL                                                       000340003500000C04000F    X                                                                                                    00122
+V02VBAP                          VBAP-MATNR                                                            000280002900000C04000      VBAK                          TEXT_VBAP_MATNR                                                       00123
+V02VBAK                          TEXT_VBAP_MATNR                                                       000300003100000C04000F    X                                                                                                    00124
+V02VBAP                          VBAP-POSNR                                                            000260002700000N00600                                                                                                          00125
+V02VBKD                          VBKD-BSTKD_E                                                          002470024800000C03500                                                                                                          00126
+V99VBAK                          CUSTGRPTEXT                                                           003070030800000C02000F                                                                                                         00127
+V99VBAK                          MGN                                                                   002910029200000P01802FF                                                                                                        00128
+V99VBAK                          ZNDA                                                                  002890029000000P01802FF                                                                                                        00129
+V99VBAK                          ZDPL                                                                  002840028500000P01802FF                                                                                                        00130
+*DBSF
+TDBSG
+VVBAK                                                        00002
+VKNA1                                                        00175
+VVBAP                                                        00006
+VMARC                                                        00257
+VVBUP                                                        00106
+VVBKD                                                        00246
+*DBSG
+TDBAN
+*DBAN
+TDBJT
+VVBAK                          I00000000000000000000000000000000          9           6         250         200
+VKNA1                          I00000000000000000000000000000000        307          79         250         200
+VVBAP                          L00000000000000000000000000000000         15         343         250         200
+VMARC                          L00000000000000000000000000000000        325         555         241         197
+VVBUP                          L00000000000000000000000000000000          6         903         250         200
+VVBKD                           00000000000000000000000000000000        287         931         250         200
+*DBJT
+TDBJC
+V  VBAK                                                                                                KNA1
+V  VBAK                                                                                                VBAP
+V  VBAP                                                                                                MARC
+V  VBAP                                                                                                VBKD
+V  VBAP                                                                                                VBUP
+V1 VBAK                          VBAK-KUNNR                                                            KNA1                          KNA1-KUNNR
+V2 VBAK                          VBAK-VBELN                                                            VBAP                          VBAP-VBELN
+V1 VBAP                          VBAP-MATNR                                                            MARC                          MARC-MATNR
+V2 VBAP                          VBAP-WERKS                                                            MARC                          MARC-WERKS
+V3 VBAP                          VBAP-POSNR                                                            VBKD                          VBKD-POSNR
+V4 VBAP                          VBAP-VBELN                                                            VBKD                          VBKD-VBELN
+V5 VBAP                          VBAP-POSNR                                                            VBUP                          VBUP-POSNR
+V6 VBAP                          VBAP-VBELN                                                            VBUP                          VBUP-VBELN
+*DBJC
+TDBZT
+*DBZT
+TDBZC
+V                              **START***********************                                        00000000000000000
+VVBAK                          ATP_QTY                                                               05002820028300000P00801903QUANVBAP-KWMENG
+VVBAK                          BILLTO                                                                03001940019500000C01001000CHARVBAK-KUNNR
+VVBAK                          BRAND                                                                 09002420024300000C01801800CHARVBAP-PRODH
+VVBAK                          BRANDNAME                                                             10002440024500000C04004000CHART179T-VTEXT
+VVBAK                          BUYERID                                                               08002620026300000C00300300CHARLFM2-DISPO
+VVBAK                          BUYERNAME                                                             07002640026500000C01801800CHART024D-DSNAM
+VVBAK                          CASE_QTY                                                              05001390014000000P00701703QUANVBAP-ZMENG
+VVBAK                          CONF_DATE                                                             04001310013200000D00801000DATSVBEP-EDATU
+VVBAK                          CUSTGRP                                                               07001820018300000C00200200CHARVBKD-KDGRP
+VVBAK                          CUSTGRPTEXT                                                           08003070030800000C02002000CHART151T-KTEXT
+VVBAK                          DRIVERS                                                               00001270012800000C04004000
+VVBAK                          ITEMREQDATE                                                           07002120021300000D00801000DATSVBEP-EDATU
+VVBAK                          MGN                                                                   09002910029200000P00701802CURRVBRP-WAVWR
+VVBAK                          OPEN_PO                                                               09002660026700000C01001000CHAREKPO-EBELN
+VVBAK                          OPEN_PO_ITM                                                           07002680026900000N00500500NUMCEKPO-EBELP
+VVBAK                          PACOMMENTS                                                            01002320023300000C04004000
+VVBAK                          PCNAME                                                                03001370013800000C02002000CHARCEPCT-KTEXT
+VVBAK                          POITEM_DESC                                                           02001350013600000C02002000CHART157E-GRTXT
+VVBAK                          PO_QTY                                                                10002700027100000P00701703QUANEKET-MENGE
+VVBAK                          SALESOFF                                                              06001450014600000C02002000CHARTVKBT-BEZEI
+VVBAK                          SIZE                                                                  12002400024100000C07007000CHARAUSP-ATWRT
+VVBAK                          SLDATE                                                                05001570015800000D00801000DATSVBEP-EDATU
+VVBAK                          SPECIAL                                                               01001290013000000C04004000
+VVBAK                          TEXT_KNA1_COUNC                                                       00002550025600000C02002000CHART005F-BEZEI                                                            XKNA1                          KNA1-COUNC
+VVBAK                          TEXT_KNA1_KTOKD                                                       00001860018700000C03003000CHART077X-TXT30                                                            XKNA1                          KNA1-KTOKD
+VVBAK                          TEXT_MARC_MAABC                                                       00002600026100000C03003000CHARTMABCT-TMABC                                                           XMARC                          MARC-MAABC
+VVBAK                          TEXT_VBAK_ABRVW                                                       00001130011400000C02002000CHARTVLVT-BEZEI                                                            XVBAK                          VBAK-ABRVW
+VVBAK                          TEXT_VBAK_AUART                                                       00000130001400000C02002000CHARTVAKT-BEZEI                                                            XVBAK                          VBAK-AUART
+VVBAK                          TEXT_VBAK_AUGRU                                                       00000170001800000C04004000CHARTVAUT-BEZEI                                                            XVBAK                          VBAK-AUGRU
+VVBAK                          TEXT_VBAK_BSARK                                                       00002800028100000C02002000CHART176T-VTEXT                                                            XVBAK                          VBAK-BSARK
+VVBAK                          TEXT_VBAK_FAKSK                                                       00002300023100000C02002000CHARTVFST-VTEXT                                                            XVBAK                          VBAK-FAKSK
+VVBAK                          TEXT_VBAK_KUNNR                                                       00000230002400000C03503500CHARKNA1-NAME1                                                             XVBAK                          VBAK-KUNNR
+VVBAK                          TEXT_VBAK_LIFSK                                                       00001670016800000C02002000CHARTVLST-VTEXT                                                            XVBAK                          VBAK-LIFSK
+VVBAK                          TEXT_VBAK_VKORG                                                       00001530015400000C02002000CHARTVKOT-VTEXT                                                            XVBAK                          VBAK-VKORG
+VVBAK                          TEXT_VBAK_VSBED                                                       00002360023700000C02002000CHARTVSBT-VTEXT                                                            XVBAK                          VBAK-VSBED
+VVBAK                          TEXT_VBAK_ZZROUTE                                                     00000910009200000C04004000CHARTVROT-BEZEI                                                            XVBAK                          VBAK-ZZROUTE
+VVBAK                          TEXT_VBAP_ABGRU                                                       00000420004300000C04004000CHARTVAGT-BEZEI                                                            XVBAP                          VBAP-ABGRU
+VVBAK                          TEXT_VBAP_KNUMA_AG                                                    00002020020300000C04004000CHARKONA-BOTEXT                                                            XVBAP                          VBAP-KNUMA_AG
+VVBAK                          TEXT_VBAP_MATKL                                                       00000340003500000C04004000CHARRGSBS-TITLE                                                            XVBAP                          VBAP-MATKL
+VVBAK                          TEXT_VBAP_MATNR                                                       00000300003100000C04004000CHARMAKT-MAKTX                                                             XVBAP                          VBAP-MATNR
+VVBAK                          TEXT_VBAP_PRODH                                                       00000380003900000C04004000CHART179T-VTEXT                                                            XVBAP                          VBAP-PRODH
+VVBAK                          TEXT_VBAP_PROVG                                                       00001490015000000C02002000CHARTVPRT-VTEXT                                                            XVBAP                          VBAP-PROVG
+VVBAK                          TEXT_VBAP_PSTYV                                                       00000640006500000C02002000CHARTVAPT-VTEXT                                                            XVBAP                          VBAP-PSTYV
+VVBAK                          TEXT_VBAP_ROUTE                                                       00000970009800000C04004000CHARTVROT-BEZEI                                                            XVBAP                          VBAP-ROUTE
+VVBAK                          TEXT_VBAP_VKAUS                                                       00001610016200000C02002000CHARTVLVT-BEZEI                                                            XVBAP                          VBAP-VKAUS
+VVBAK                          TEXT_VBAP_WERKS                                                       00002510025200000C03003000CHART001W-NAME1                                                            XVBAP                          VBAP-WERKS
+VVBAK                          TEXT_VBAP_ZZPER_DISCOUNT                                              00001710017200000C06006000CHARDD07D-DDTEXT                                                           XVBAP                          VBAP-ZZPER_DISCOUNT
+VVBAK                          TEXT_VBKD_KDGRP                                                       00002990030000000C02002000CHART151T-KTEXT                                                            XVBKD                          VBKD-KDGRP
+VVBAK                          TEXT_VBUP_LFSTA                                                       00001090011000000C06006000CHARDD07D-DDTEXT                                                           XVBUP                          VBUP-LFSTA
+VVBAK                          VENDOR                                                                02001250012600000C01001000CHARKNA1-KUNNR
+VVBAK                          VENDOR_NAME                                                           03002100021100000C03503500CHARLFA1-NAME1
+VVBAK                          YOURREF                                                               02001880018900000C01201200CHARVBKD-IHREZ
+VVBAK                          ZCOM                                                                  02001550015600000P00701802CURRKONV-KWERT
+VVBAK                          ZCOST_SIGN                                                            08002200022100000P00701802CURRVBAP-WAVWR
+VVBAK                          ZDPL                                                                  02002840028500000P00701802CURRKONV-KWERT
+VVBAK                          ZFAD                                                                  07001900019100000P00701802CURRKONV-KWERT
+VVBAK                          ZMARGIN                                                               09002180021900000P00802102CURRVBAP-NETWR
+VVBAK                          ZNDA                                                                  02002890029000000P00701802CURRKONV-KWERT
+VVBAK                          ZNET_SIG                                                              08002140021500000P00802102CURRVBAP-NETWR
+VVBAK                          ZP34                                                                  00000480004900000P00701802CURRKONV-KWERT
+VVBAK                          ZQTY_SIGN                                                             07002160021700000P00801903QUANVBAP-KWMENG
+VVBAK                          ZSAM_REQ                                                              10002240022500000C01001000CHARVBPA-KUNNR
+VVBAK                          ZSAM_REQ_NAME                                                         11002260022700000C03503500CHARKNA1-NAME1
+VVBAK                          ZSITEMREP                                                             00000680006900000C01001000CHARKNA1-KUNNR
+VVBAK                          ZSNAME                                                                01000700007100000C03503500CHARKNA1-NAME1
+VVBAK                          ZSPL                                                                  07002740027500000P00701802CURRKONV-KWERT
+*DBZC
+TDBZL
+V                              **START***********************                                        0000dATA: lv_msg(255) TYPE c.
+V                              **START***********************                                        0001DATA: lt_tvko TYPE STANDARD TABLE OF tvko.
+V                              **START***********************                                        0002DATA: ls_tvko TYPE                   tvko.
+V                              **START***********************                                        0003SELECT *
+V                              **START***********************                                        0004  INTO TABLE lt_tvko
+V                              **START***********************                                        0005  FROM tvko
+V                              **START***********************                                        0006 WHERE VKORG in VKORG.
+V                              **START***********************                                        0007IF sy-subrc = 0.
+V                              **START***********************                                        0008  LOOP AT lt_tvko INTO ls_tvko.
+V                              **START***********************                                        0009    AUTHORITY-CHECK OBJECT 'V_KNA1_VKO'
+V                              **START***********************                                        0010                       ID 'VKORG' FIELD ls_TVKO-VKORG
+V                              **START***********************                                        0011                       ID 'ACTVT' FIELD '03'.
+V                              **START***********************                                        0012    IF sy-subrc <> 0.
+V                              **START***********************                                        0013      CONCATENATE 'Not Authorized for Sales Organization'
+V                              **START***********************                                        0014                  ls_tvko-vkorg
+V                              **START***********************                                        0015             INTO lv_msg
+V                              **START***********************                                        0016        SEPARATED BY space.
+V                              **START***********************                                        0017    ENDIF.
+V                              **START***********************                                        0018  ENDLOOP.
+V                              **START***********************                                        0019  IF NOT lv_msg IS INITIAL.
+V                              **START***********************                                        0020    MESSAGE e000(zed) WITH lv_msg.
+V                              **START***********************                                        0021  ENDIF.
+V                              **START***********************                                        0022ENDIF.
+VVBAK                          ATP_QTY                                                               0000 DATA: wa_atpca  TYPE  atpca,
+VVBAK                          ATP_QTY                                                               0001       lt_recatp TYPE TABLE OF atpcs,
+VVBAK                          ATP_QTY                                                               0002       lv_atpcs  TYPE atpcs,
+VVBAK                          ATP_QTY                                                               0003       lt_atpds  TYPE TABLE OF atpds,
+VVBAK                          ATP_QTY                                                               0004       lt_atpcs  TYPE TABLE OF atpcs,
+VVBAK                          ATP_QTY                                                               0005       lt_atp    TYPE TABLE OF atpcs,
+VVBAK                          ATP_QTY                                                               0006       wa_atpds  TYPE atpds,
+VVBAK                          ATP_QTY                                                               0007       p_po_qty  TYPE obmng.
+VVBAK                          ATP_QTY                                                               0008 REFRESH:  lt_atpcs,
+VVBAK                          ATP_QTY                                                               0009           lt_recatp,
+VVBAK                          ATP_QTY                                                               0010           lt_atp.
+VVBAK                          ATP_QTY                                                               0011 wa_atpca-anwdg = '8'.
+VVBAK                          ATP_QTY                                                               0012 wa_atpca-anwdg_orig = 'A'.
+VVBAK                          ATP_QTY                                                               0013 wa_atpca-azerg = 'T'.
+VVBAK                          ATP_QTY                                                               0014 wa_atpca-rdmod = 'A'.
+VVBAK                          ATP_QTY                                                               0015 wa_atpca-xenqmd = 'N'.
+VVBAK                          ATP_QTY                                                               0016 lv_atpcs-matnr = vbap-matnr.
+VVBAK                          ATP_QTY                                                               0017 lv_atpcs-werks = vbap-werks. .
+VVBAK                          ATP_QTY                                                               0018 lv_atpcs-prreg = 'ZA'. "'ZA' rule includes open PO's
+VVBAK                          ATP_QTY                                                               0019 lv_atpcs-chmod = 'EXP'.
+VVBAK                          ATP_QTY                                                               0020 lv_atpcs-delkz = 'VC'.
+VVBAK                          ATP_QTY                                                               0021 lv_atpcs-bdter = sy-datum.
+VVBAK                          ATP_QTY                                                               0022 lv_atpcs-xline = '1'.
+VVBAK                          ATP_QTY                                                               0023 lv_atpcs-trtyp = 'A'.
+VVBAK                          ATP_QTY                                                               0024 lv_atpcs-idxatp = '1'.
+VVBAK                          ATP_QTY                                                               0025 lv_atpcs-resmd = 'X'.
+VVBAK                          ATP_QTY                                                               0026 lv_atpcs-chkflg = 'X'.
+VVBAK                          ATP_QTY                                                               0027 lv_atpcs-lgort = vbap-lgort.
+VVBAK                          ATP_QTY                                                               0028clear atp_qty.
+VVBAK                          ATP_QTY                                                               0029if vbap-abgru = '20'.
+VVBAK                          ATP_QTY                                                               0030
+VVBAK                          ATP_QTY                                                               0031
+VVBAK                          ATP_QTY                                                               0032 APPEND lv_atpcs TO lt_atpcs.
+VVBAK                          ATP_QTY                                                               0033 lv_atpcs-lgort = vbap-lgort.
+VVBAK                          ATP_QTY                                                               0034 APPEND lv_atpcs TO lt_recatp.
+VVBAK                          ATP_QTY                                                               0035 lv_atpcs-prreg = 'A'. "use 'A' rule for on hand
+VVBAK                          ATP_QTY                                                               0036 APPEND lv_atpcs TO lt_atp.
+VVBAK                          ATP_QTY                                                               0037 CLEAR atp_qty.
+VVBAK                          ATP_QTY                                                               0038** get on hand qty with 'A' rule
+VVBAK                          ATP_QTY                                                               0039 refresh: lt_atpds.
+VVBAK                          ATP_QTY                                                               0040 CALL FUNCTION 'AVAILABILITY_CHECK_S4'   " Tic change for S4 12-22
+VVBAK                          ATP_QTY                                                               0041   TABLES
+VVBAK                          ATP_QTY                                                               0042     p_atpcsx = lt_atp
+VVBAK                          ATP_QTY                                                               0043     p_atpdsx = lt_atpds
+VVBAK                          ATP_QTY                                                               0044   CHANGING
+VVBAK                          ATP_QTY                                                               0045     p_atpca  = wa_atpca
+VVBAK                          ATP_QTY                                                               0046   EXCEPTIONS
+VVBAK                          ATP_QTY                                                               0047     error    = 1.
+VVBAK                          ATP_QTY                                                               0048 CLEAR atp_qty.
+VVBAK                          ATP_QTY                                                               0049 READ TABLE lt_atpds INTO wa_atpds WITH KEY delkz = 'LB' " get plant stock total
+VVBAK                          ATP_QTY                                                               0050                                                  atpnr+6(4) = vbap-lgort. " storage location
+VVBAK                          ATP_QTY                                                               0051 IF sy-subrc = 0.
+VVBAK                          ATP_QTY                                                               0052   atp_qty =  wa_atpds-qty.
+VVBAK                          ATP_QTY                                                               0053 ENDIF.
+VVBAK                          ATP_QTY                                                               0054
+VVBAK                          ATP_QTY                                                               0055endif.
+VVBAK                          BILLTO                                                                0000clear billto.
+VVBAK                          BILLTO                                                                0001select single KUNNR into billto
+VVBAK                          BILLTO                                                                0002  from vbpa
+VVBAK                          BILLTO                                                                0003  where VBELN = vbak-VBELN
+VVBAK                          BILLTO                                                                0004  and PARVW = 'RE'
+VVBAK                          BILLTO                                                                0005  and POSNR = '000000'.
+VVBAK                          BRAND                                                                 0000clear brand.
+VVBAK                          BRAND                                                                 0001brand = vbap-prodh+2(4).
+VVBAK                          BRANDNAME                                                             0000
+VVBAK                          BRANDNAME                                                             0001clear brandname.
+VVBAK                          BRANDNAME                                                             0002select single VTEXT from t179t
+VVBAK                          BRANDNAME                                                             0003  into brandname
+VVBAK                          BRANDNAME                                                             0004  where PRODH = vbap-prodh+0(6).
+VVBAK                          BUYERID                                                               0000clear buyerid.
+VVBAK                          BUYERID                                                               0001*select single dispo from lfm2
+VVBAK                          BUYERID                                                               0002*into buyerid
+VVBAK                          BUYERID                                                               0003*where lifnr = vendor
+VVBAK                          BUYERID                                                               0004*and werks = vbap-werks.
+VVBAK                          BUYERID                                                               0005
+VVBAK                          BUYERID                                                               0006select a~dispo b~dsnam into (buyerid , buyername)
+VVBAK                          BUYERID                                                               0007from lfm2 as a inner join T024D as b on a~werks = b~werks
+VVBAK                          BUYERID                                                               0008and a~DISPO = b~dispo
+VVBAK                          BUYERID                                                               0009where a~lifnr = vendor
+VVBAK                          BUYERID                                                               0010and a~werks = vbap-werks.
+VVBAK                          BUYERID                                                               0011  endselect.
+VVBAK                          BUYERNAME                                                             0000clear buyername.
+VVBAK                          CASE_QTY                                                              0000clear case_qty.
+VVBAK                          CASE_QTY                                                              0001data: lv_meinh type LRMEI.
+VVBAK                          CASE_QTY                                                              0002select single meinh
+VVBAK                          CASE_QTY                                                              0003  into lv_meinh
+VVBAK                          CASE_QTY                                                              0004  from marm
+VVBAK                          CASE_QTY                                                              0005 where matnr = vbap-matnr
+VVBAK                          CASE_QTY                                                              0006   and meinh = 'CS'.
+VVBAK                          CASE_QTY                                                              0007if sy-subrc = 0.
+VVBAK                          CASE_QTY                                                              0008  CALL FUNCTION 'MATERIAL_CONVERT_QUANTITY'
+VVBAK                          CASE_QTY                                                              0009    EXPORTING
+VVBAK                          CASE_QTY                                                              0010      pi_material_src    = vbap-matnr
+VVBAK                          CASE_QTY                                                              0011      pi_meinh_src       = vbap-vrkme " input unit
+VVBAK                          CASE_QTY                                                              0012      pi_quantity_src    = vbap-kwmeng
+VVBAK                          CASE_QTY                                                              0013      pi_material_dst    = vbap-matnr
+VVBAK                          CASE_QTY                                                              0014      pi_meinh_dst       = 'CS'       " output unit
+VVBAK                          CASE_QTY                                                              0015    IMPORTING
+VVBAK                          CASE_QTY                                                              0016      pe_quantity_dst    = case_qty
+VVBAK                          CASE_QTY                                                              0017    EXCEPTIONS
+VVBAK                          CASE_QTY                                                              0018      wrong_call         = 1
+VVBAK                          CASE_QTY                                                              0019      material_not_found = 2
+VVBAK                          CASE_QTY                                                              0020      no_conversion      = 3
+VVBAK                          CASE_QTY                                                              0021      OTHERS             = 4.
+VVBAK                          CASE_QTY                                                              0022
+VVBAK                          CASE_QTY                                                              0023
+VVBAK                          CASE_QTY                                                              0024
+VVBAK                          CASE_QTY                                                              0025  if sy-subrc <> 0.
+VVBAK                          CASE_QTY                                                              0026  endif.
+VVBAK                          CASE_QTY                                                              0027endif.
+VVBAK                          CONF_DATE                                                             0000clear conf_date.
+VVBAK                          CONF_DATE                                                             0001select single EDATU from vbep
+VVBAK                          CONF_DATE                                                             0002  into conf_date
+VVBAK                          CONF_DATE                                                             0003  where VBELN = vbak-VBELN
+VVBAK                          CONF_DATE                                                             0004  and POSNR = vbap-POSNR.
+VVBAK                          CUSTGRP                                                               0000clear custgrp.
+VVBAK                          CUSTGRP                                                               0001select single KDGRP from vbkd
+VVBAK                          CUSTGRP                                                               0002  into custgrp
+VVBAK                          CUSTGRP                                                               0003  where VBELN = vbak-VBELN
+VVBAK                          CUSTGRP                                                               0004  and POSNR = '000000'.
+VVBAK                          CUSTGRPTEXT                                                           0000clear custgrptext.
+VVBAK                          CUSTGRPTEXT                                                           0001select single KTEXT from T151T
+VVBAK                          CUSTGRPTEXT                                                           0002  into custgrptext
+VVBAK                          CUSTGRPTEXT                                                           0003  where KDGRP = custgrp
+VVBAK                          CUSTGRPTEXT                                                           0004  and SPRAS ='E'.
+VVBAK                          DRIVERS                                                               0000clear drivers.
+VVBAK                          DRIVERS                                                               0001TABLES:STXH.
+VVBAK                          DRIVERS                                                               0002data: TDNAME LIKE STXH-TDNAME.
+VVBAK                          DRIVERS                                                               0003DATA:BEGIN OF LINES OCCURS 0.
+VVBAK                          DRIVERS                                                               0004        INCLUDE STRUCTURE TLINE.
+VVBAK                          DRIVERS                                                               0005DATA:END OF LINES.
+VVBAK                          DRIVERS                                                               0006
+VVBAK                          DRIVERS                                                               0007MOVE vbak-VBELN TO TDNAME.
+VVBAK                          DRIVERS                                                               0008
+VVBAK                          DRIVERS                                                               0009CALL FUNCTION 'READ_TEXT'
+VVBAK                          DRIVERS                                                               0010  EXPORTING
+VVBAK                          DRIVERS                                                               0011    ID       = 'Z001'
+VVBAK                          DRIVERS                                                               0012    LANGUAGE = 'E'
+VVBAK                          DRIVERS                                                               0013    NAME     = tdname
+VVBAK                          DRIVERS                                                               0014    object = 'VBBK'
+VVBAK                          DRIVERS                                                               0015  TABLES
+VVBAK                          DRIVERS                                                               0016    LINES    = LINES
+VVBAK                          DRIVERS                                                               0017  EXCEPTIONS
+VVBAK                          DRIVERS                                                               0018    ID       = 1
+VVBAK                          DRIVERS                                                               0019    LANGUAGE = 2
+VVBAK                          DRIVERS                                                               0020    OTHERS   = 8.
+VVBAK                          DRIVERS                                                               0021
+VVBAK                          DRIVERS                                                               0022LOOP AT LINES.
+VVBAK                          DRIVERS                                                               0023 CONCATENATE  drivers LINES-TDLINE INTO drivers.
+VVBAK                          DRIVERS                                                               0024ENDLOOP.
+VVBAK                          ITEMREQDATE                                                           0000clear ITEMREQDATE.
+VVBAK                          ITEMREQDATE                                                           0001select single EDATU from vbep
+VVBAK                          ITEMREQDATE                                                           0002  into ITEMREQDATE
+VVBAK                          ITEMREQDATE                                                           0003  where VBELN = vbak-vbeln
+VVBAK                          ITEMREQDATE                                                           0004  and POSNR = vbap-posnr
+VVBAK                          ITEMREQDATE                                                           0005  and BMENG > 0.
+VVBAK                          ITEMREQDATE                                                           0006
+VVBAK                          ITEMREQDATE                                                           0007  if sy-subrc <> 0.
+VVBAK                          ITEMREQDATE                                                           0008    select single EDATU from vbep
+VVBAK                          ITEMREQDATE                                                           0009  into ITEMREQDATE
+VVBAK                          ITEMREQDATE                                                           0010  where VBELN = vbak-vbeln
+VVBAK                          ITEMREQDATE                                                           0011  and POSNR = vbap-posnr.
+VVBAK                          ITEMREQDATE                                                           0012      endif.
+VVBAK                          MGN                                                                   0000clear mgn.
+VVBAK                          MGN                                                                   0001if znet_sig <> 0 and zp34 <> 0.
+VVBAK                          MGN                                                                   0002mgn = ( ( znet_sig + zdpl - ZNDA - zcost_sign ) / znet_sig ) * 100.
+VVBAK                          MGN                                                                   0003endif.
+VVBAK                          OPEN_PO                                                               0000clear open_po.
+VVBAK                          OPEN_PO                                                               0001if vbap-abgru = '20'.
+VVBAK                          OPEN_PO                                                               0002select a~EBELN a~EBELP into (open_po , open_PO_ITM)
+VVBAK                          OPEN_PO                                                               0003  from ekpo as a INNER JOIN eket as b
+VVBAK                          OPEN_PO                                                               0004                    on a~ebeln = b~ebeln
+VVBAK                          OPEN_PO                                                               0005                    and a~ebelp = b~ebelp
+VVBAK                          OPEN_PO                                                               0006                   where a~matnr = vbap-matnr
+VVBAK                          OPEN_PO                                                               0007                     and a~werks = vbap-werks
+VVBAK                          OPEN_PO                                                               0008                     and a~loekz eq ' '
+VVBAK                          OPEN_PO                                                               0009                     and a~elikz eq ' '
+VVBAK                          OPEN_PO                                                               0010                     and b~MENGE GT 0
+VVBAK                          OPEN_PO                                                               0011                     and b~WEMNG = 0
+VVBAK                          OPEN_PO                                                               0012  order by b~EINDT descending.
+VVBAK                          OPEN_PO                                                               0013endselect.
+VVBAK                          OPEN_PO                                                               0014endif.
+VVBAK                          OPEN_PO_ITM                                                           0000
+VVBAK                          OPEN_PO_ITM                                                           0001clear open_po_itm.
+VVBAK                          PACOMMENTS                                                            0000clear pacomments.
+VVBAK                          PACOMMENTS                                                            0001
+VVBAK                          PACOMMENTS                                                            0002data: TDNAME3 LIKE STXH-TDNAME.
+VVBAK                          PACOMMENTS                                                            0003DATA:BEGIN OF LINES3 OCCURS 0.
+VVBAK                          PACOMMENTS                                                            0004        INCLUDE STRUCTURE TLINE.
+VVBAK                          PACOMMENTS                                                            0005DATA:END OF LINES3.
+VVBAK                          PACOMMENTS                                                            0006MOVE vbak-VBELN TO TDNAME3.
+VVBAK                          PACOMMENTS                                                            0007CALL FUNCTION 'READ_TEXT'
+VVBAK                          PACOMMENTS                                                            0008  EXPORTING
+VVBAK                          PACOMMENTS                                                            0009    ID       = 'Z005'
+VVBAK                          PACOMMENTS                                                            0010    LANGUAGE = 'E'
+VVBAK                          PACOMMENTS                                                            0011    NAME     = tdname3
+VVBAK                          PACOMMENTS                                                            0012    object = 'VBBK'
+VVBAK                          PACOMMENTS                                                            0013  TABLES
+VVBAK                          PACOMMENTS                                                            0014    LINES    = LINES3
+VVBAK                          PACOMMENTS                                                            0015  EXCEPTIONS
+VVBAK                          PACOMMENTS                                                            0016    ID       = 1
+VVBAK                          PACOMMENTS                                                            0017    LANGUAGE = 2
+VVBAK                          PACOMMENTS                                                            0018    OTHERS   = 8.
+VVBAK                          PACOMMENTS                                                            0019LOOP AT LINES3.
+VVBAK                          PACOMMENTS                                                            0020 CONCATENATE  pacomments LINES3-TDLINE into pacomments.
+VVBAK                          PACOMMENTS                                                            0021ENDLOOP.
+VVBAK                          PACOMMENTS                                                            0022
+VVBAK                          PACOMMENTS                                                            0023clear lines3.
+VVBAK                          PACOMMENTS                                                            0024refresh lines3[].
+VVBAK                          PCNAME                                                                0000clear pcname.
+VVBAK                          PCNAME                                                                0001select single KTEXT from CEPCT
+VVBAK                          PCNAME                                                                0002  into pcname
+VVBAK                          PCNAME                                                                0003  where SPRAS = 'E'
+VVBAK                          PCNAME                                                                0004  and KOKRS = '1000'
+VVBAK                          PCNAME                                                                0005  and PRCTR = vbap-PRCTR.
+VVBAK                          POITEM_DESC                                                           0000clear poitem_desc.
+VVBAK                          POITEM_DESC                                                           0001select single GRTXT from T157e
+VVBAK                          POITEM_DESC                                                           0002into poitem_desc
+VVBAK                          POITEM_DESC                                                           0003where SPRAS = 'E'
+VVBAK                          POITEM_DESC                                                           0004and BWART = '657'
+VVBAK                          POITEM_DESC                                                           0005and GRUND = vbap-posex.
+VVBAK                          PO_QTY                                                                0000clear PO_QTY.
+VVBAK                          PO_QTY                                                                0001if vbap-abgru = '20'.
+VVBAK                          PO_QTY                                                                0002select  MENGE into  PO_QTy
+VVBAK                          PO_QTY                                                                0003  from eket
+VVBAK                          PO_QTY                                                                0004  where ebeln = open_PO
+VVBAK                          PO_QTY                                                                0005  and EBELP = open_PO_Itm.
+VVBAK                          PO_QTY                                                                0006  endselect.
+VVBAK                          PO_QTY                                                                0007endif.
+VVBAK                          SALESOFF                                                              0000clear salesoff.
+VVBAK                          SALESOFF                                                              0001select single BEZEI from TVKBT
+VVBAK                          SALESOFF                                                              0002into salesoff
+VVBAK                          SALESOFF                                                              0003where SPRAS = 'E'
+VVBAK                          SALESOFF                                                              0004and VKBUR = vbak-vkbur.
+VVBAK                          SIZE                                                                  0000clear size.
+VVBAK                          SIZE                                                                  0001Data: lw_objek TYPE objnum.
+VVBAK                          SIZE                                                                  0002lw_objek = vbap-matnr.
+VVBAK                          SIZE                                                                  0003select single ATWRT from ausp
+VVBAK                          SIZE                                                                  0004  into size
+VVBAK                          SIZE                                                                  0005  where OBJEK = lw_objek
+VVBAK                          SIZE                                                                  0006  and ATINN = '0000000001'
+VVBAK                          SIZE                                                                  0007  and KLART = '001'.
+VVBAK                          SLDATE                                                                0000clear sldate.
+VVBAK                          SLDATE                                                                0001Select single EDATU from vbep into sldate
+VVBAK                          SLDATE                                                                0002  where VBELN = vbap-VBELN
+VVBAK                          SLDATE                                                                0003  and POSNR = vbap-posnr
+VVBAK                          SLDATE                                                                0004  and ETENR = '1'.
+VVBAK                          SPECIAL                                                               0000clear special.
+VVBAK                          SPECIAL                                                               0001
+VVBAK                          SPECIAL                                                               0002
+VVBAK                          SPECIAL                                                               0003data: TDNAME2 LIKE STXH-TDNAME.
+VVBAK                          SPECIAL                                                               0004DATA:BEGIN OF LINES2 OCCURS 0.
+VVBAK                          SPECIAL                                                               0005        INCLUDE STRUCTURE TLINE.
+VVBAK                          SPECIAL                                                               0006DATA:END OF LINES2.
+VVBAK                          SPECIAL                                                               0007
+VVBAK                          SPECIAL                                                               0008
+VVBAK                          SPECIAL                                                               0009
+VVBAK                          SPECIAL                                                               0010MOVE vbak-VBELN TO TDNAME2.
+VVBAK                          SPECIAL                                                               0011
+VVBAK                          SPECIAL                                                               0012CALL FUNCTION 'READ_TEXT'
+VVBAK                          SPECIAL                                                               0013  EXPORTING
+VVBAK                          SPECIAL                                                               0014    ID       = 'Z002'
+VVBAK                          SPECIAL                                                               0015    LANGUAGE = 'E'
+VVBAK                          SPECIAL                                                               0016    NAME     = tdname2
+VVBAK                          SPECIAL                                                               0017    object = 'VBBK'
+VVBAK                          SPECIAL                                                               0018  TABLES
+VVBAK                          SPECIAL                                                               0019    LINES    = LINES2
+VVBAK                          SPECIAL                                                               0020  EXCEPTIONS
+VVBAK                          SPECIAL                                                               0021    ID       = 1
+VVBAK                          SPECIAL                                                               0022    LANGUAGE = 2
+VVBAK                          SPECIAL                                                               0023    OTHERS   = 8.
+VVBAK                          SPECIAL                                                               0024
+VVBAK                          SPECIAL                                                               0025LOOP AT LINES2.
+VVBAK                          SPECIAL                                                               0026 CONCATENATE  special LINES2-TDLINE INTO special.
+VVBAK                          SPECIAL                                                               0027ENDLOOP.
+VVBAK                          VENDOR                                                                0000clear vendor.
+VVBAK                          VENDOR                                                                0001select single lifnr from vbpa
+VVBAK                          VENDOR                                                                0002  into vendor
+VVBAK                          VENDOR                                                                0003  where VBELN = vbaP-vbeln
+VVBAK                          VENDOR                                                                0004  and POSNR = vbap-posnr
+VVBAK                          VENDOR                                                                0005  and PARVW = 'LF'.
+VVBAK                          VENDOR_NAME                                                           0000clear vendor_name.
+VVBAK                          VENDOR_NAME                                                           0001select single name1 from lfa1
+VVBAK                          VENDOR_NAME                                                           0002  into vendor_name
+VVBAK                          VENDOR_NAME                                                           0003  where LIFNR = vendor.
+VVBAK                          YOURREF                                                               0000clear yourref.
+VVBAK                          YOURREF                                                               0001select single IHREZ from vbkd
+VVBAK                          YOURREF                                                               0002into yourref
+VVBAK                          YOURREF                                                               0003where VBELN = vbak-VBELN
+VVBAK                          YOURREF                                                               0004and posnr = '000000'.
+VVBAK                          ZCOM                                                                  0000clear zcom.
+VVBAK                          ZCOM                                                                  0001If vbak-ERDAT < '20230408'.
+VVBAK                          ZCOM                                                                  0002select single KWERT from konv
+VVBAK                          ZCOM                                                                  0003  into zcom
+VVBAK                          ZCOM                                                                  0004  where KNUMV = vbak-knumv
+VVBAK                          ZCOM                                                                  0005  and KPOSN = vbAp-posnr
+VVBAK                          ZCOM                                                                  0006  and KSCHL = 'ZCOM'.
+VVBAK                          ZCOM                                                                  0007 endif.
+VVBAK                          ZCOM                                                                  0008 If vbak-ERDAT > '20230408'.
+VVBAK                          ZCOM                                                                  0009select single KWERT from PRCD_ELEMENTS
+VVBAK                          ZCOM                                                                  0010  into zcom
+VVBAK                          ZCOM                                                                  0011  where KNUMV = vbak-knumv
+VVBAK                          ZCOM                                                                  0012  and KPOSN = vbAp-posnr
+VVBAK                          ZCOM                                                                  0013  and KSCHL = 'ZCOM'.
+VVBAK                          ZCOM                                                                  0014    endif.
+VVBAK                          ZCOM                                                                  0015
+VVBAK                          ZCOM                                                                  0016
+VVBAK                          ZCOM                                                                  0017  if vbAk-VBTYP = 'K'
+VVBAK                          ZCOM                                                                  0018  or vbAk-VBTYP = 'H'.
+VVBAK                          ZCOM                                                                  0019  zcom = zcom * -1.
+VVBAK                          ZCOM                                                                  0020endif.
+VVBAK                          ZCOST_SIGN                                                            0000
+VVBAK                          ZCOST_SIGN                                                            0001
+VVBAK                          ZCOST_SIGN                                                            0002
+VVBAK                          ZCOST_SIGN                                                            0003
+VVBAK                          ZCOST_SIGN                                                            0004
+VVBAK                          ZCOST_SIGN                                                            0005
+VVBAK                          ZCOST_SIGN                                                            0006clear zcost_sign.
+VVBAK                          ZCOST_SIGN                                                            0007zcost_sign = vbap-wavwr.
+VVBAK                          ZCOST_SIGN                                                            0008If vbak-VBTYP = 'H'.
+VVBAK                          ZCOST_SIGN                                                            0009  zcost_sign = zcost_sign * -1.
+VVBAK                          ZCOST_SIGN                                                            0010  endif.
+VVBAK                          ZDPL                                                                  0000clear zdpl.
+VVBAK                          ZDPL                                                                  0001
+VVBAK                          ZDPL                                                                  0002
+VVBAK                          ZDPL                                                                  0003select single kwert
+VVBAK                          ZDPL                                                                  0004  into zdpl
+VVBAK                          ZDPL                                                                  0005  from PRCD_ELEMENTS
+VVBAK                          ZDPL                                                                  0006  where KNUMV = vbak-knumv
+VVBAK                          ZDPL                                                                  0007  and KPOSN = vbap-posnr
+VVBAK                          ZDPL                                                                  0008  and KSCHL = 'ZDPL'.
+VVBAK                          ZDPL                                                                  0009
+VVBAK                          ZDPL                                                                  0010
+VVBAK                          ZDPL                                                                  0011
+VVBAK                          ZDPL                                                                  0012  if vbak-VBTYP = 'O'
+VVBAK                          ZDPL                                                                  0013  or vbak-VBTYP = 'N'.
+VVBAK                          ZDPL                                                                  0014  Zdpl = Zdpl * -1.
+VVBAK                          ZDPL                                                                  0015endif.
+VVBAK                          ZFAD                                                                  0000clear zfad.
+VVBAK                          ZFAD                                                                  0001If vbak-ERDAT < '20230408'.
+VVBAK                          ZFAD                                                                  0002select single KWERT from konv
+VVBAK                          ZFAD                                                                  0003  into zfad
+VVBAK                          ZFAD                                                                  0004  where KNUMV = vbak-knumv
+VVBAK                          ZFAD                                                                  0005  and KPOSN = vbAp-posnr
+VVBAK                          ZFAD                                                                  0006  and KSCHL = 'ZFAD'.
+VVBAK                          ZFAD                                                                  0007  ENDIF.
+VVBAK                          ZFAD                                                                  0008
+VVBAK                          ZFAD                                                                  0009  If vbak-ERDAT > '20230408'.
+VVBAK                          ZFAD                                                                  0010select single KWERT from PRCD_ELEMENTS
+VVBAK                          ZFAD                                                                  0011  into zFAD
+VVBAK                          ZFAD                                                                  0012  where KNUMV = vbak-knumv
+VVBAK                          ZFAD                                                                  0013  and KPOSN = vbAp-posnr
+VVBAK                          ZFAD                                                                  0014  and KSCHL = 'ZFAD'.
+VVBAK                          ZFAD                                                                  0015    endif.
+VVBAK                          ZFAD                                                                  0016
+VVBAK                          ZFAD                                                                  0017
+VVBAK                          ZFAD                                                                  0018
+VVBAK                          ZFAD                                                                  0019  if vbAk-VBTYP = 'K'
+VVBAK                          ZFAD                                                                  0020  or vbAk-VBTYP = 'H'.
+VVBAK                          ZFAD                                                                  0021  zFAD = ZFAD * -1.
+VVBAK                          ZFAD                                                                  0022endif.
+VVBAK                          ZMARGIN                                                               0000clear zmargin.
+VVBAK                          ZMARGIN                                                               0001
+VVBAK                          ZMARGIN                                                               0002
+VVBAK                          ZMARGIN                                                               0003
+VVBAK                          ZMARGIN                                                               0004if znet_sig <> 0 and zp34 <> 0.
+VVBAK                          ZMARGIN                                                               0005zmargin = ( znet_sig + zdpl - ZNDA - zcost_sign ).
+VVBAK                          ZMARGIN                                                               0006endif.
+VVBAK                          ZNDA                                                                  0000clear znda.
+VVBAK                          ZNDA                                                                  0001
+VVBAK                          ZNDA                                                                  0002
+VVBAK                          ZNDA                                                                  0003select single kwert
+VVBAK                          ZNDA                                                                  0004  into znda
+VVBAK                          ZNDA                                                                  0005  from PRCD_ELEMENTS
+VVBAK                          ZNDA                                                                  0006  where KNUMV = vbak-knumv
+VVBAK                          ZNDA                                                                  0007  and KPOSN = vbap-posnr
+VVBAK                          ZNDA                                                                  0008  and KSCHL = 'ZNDA'.
+VVBAK                          ZNDA                                                                  0009
+VVBAK                          ZNDA                                                                  0010
+VVBAK                          ZNDA                                                                  0011
+VVBAK                          ZNDA                                                                  0012  if vbak-VBTYP = 'O'
+VVBAK                          ZNDA                                                                  0013  or vbak-VBTYP = 'N'.
+VVBAK                          ZNDA                                                                  0014  Znda = Znda * -1.
+VVBAK                          ZNDA                                                                  0015endif.
+VVBAK                          ZNET_SIG                                                              0000clear znet_sig.
+VVBAK                          ZNET_SIG                                                              0001znet_sig = vbap-netwr.
+VVBAK                          ZNET_SIG                                                              0002If vbak-VBTYP = 'H'.
+VVBAK                          ZNET_SIG                                                              0003  znet_sig = znet_sig * -1.
+VVBAK                          ZNET_SIG                                                              0004  zqty_sign = zqty_sign * -1.
+VVBAK                          ZNET_SIG                                                              0005  CASE_QTY = CASE_QTY * -1.
+VVBAK                          ZNET_SIG                                                              0006  endif.
+VVBAK                          ZP34                                                                  0000clear zp34.
+VVBAK                          ZP34                                                                  0001types: begin of lty_zp34,
+VVBAK                          ZP34                                                                  0002         ZAEHK type DZAEHK,
+VVBAK                          ZP34                                                                  0003         kwert type kwert,
+VVBAK                          ZP34                                                                  0004       end of lty_zp34.
+VVBAK                          ZP34                                                                  0005data: lt_zp34 type standard table of lty_zp34.
+VVBAK                          ZP34                                                                  0006data: ls_zp34 type                   lty_zp34.
+VVBAK                          ZP34                                                                  0007
+VVBAK                          ZP34                                                                  0008If vbak-ERDAT < '20230408'.
+VVBAK                          ZP34                                                                  0009
+VVBAK                          ZP34                                                                  0010select zaehk
+VVBAK                          ZP34                                                                  0011       kwert
+VVBAK                          ZP34                                                                  0012  into table lt_zp34
+VVBAK                          ZP34                                                                  0013  from konv
+VVBAK                          ZP34                                                                  0014  where KNUMV = vbak-knumv
+VVBAK                          ZP34                                                                  0015  and KPOSN = vbap-posnr
+VVBAK                          ZP34                                                                  0016  and KSCHL = 'ZP34'.
+VVBAK                          ZP34                                                                  0017  if sy-subrc = 0.
+VVBAK                          ZP34                                                                  0018  sort lt_zp34 by zaehk descending.
+VVBAK                          ZP34                                                                  0019  read table lt_zp34 into ls_zp34 index 1.
+VVBAK                          ZP34                                                                  0020  if sy-subrc = 0.
+VVBAK                          ZP34                                                                  0021   zp34 = ls_zp34-kwert.
+VVBAK                          ZP34                                                                  0022  else.
+VVBAK                          ZP34                                                                  0023   clear zp34.
+VVBAK                          ZP34                                                                  0024  endif.
+VVBAK                          ZP34                                                                  0025  endif.
+VVBAK                          ZP34                                                                  0026
+VVBAK                          ZP34                                                                  0027  ENDIF.
+VVBAK                          ZP34                                                                  0028
+VVBAK                          ZP34                                                                  0029
+VVBAK                          ZP34                                                                  0030  If vbak-ERDAT > '20230408'.
+VVBAK                          ZP34                                                                  0031
+VVBAK                          ZP34                                                                  0032select zaehk
+VVBAK                          ZP34                                                                  0033       kwert
+VVBAK                          ZP34                                                                  0034  into table lt_zp34
+VVBAK                          ZP34                                                                  0035  from PRCD_ELEMENTS
+VVBAK                          ZP34                                                                  0036  where KNUMV = vbak-knumv
+VVBAK                          ZP34                                                                  0037  and KPOSN = vbap-posnr
+VVBAK                          ZP34                                                                  0038  and KSCHL = 'ZP34'.
+VVBAK                          ZP34                                                                  0039  if sy-subrc = 0.
+VVBAK                          ZP34                                                                  0040  sort lt_zp34 by zaehk descending.
+VVBAK                          ZP34                                                                  0041  read table lt_zp34 into ls_zp34 index 1.
+VVBAK                          ZP34                                                                  0042  if sy-subrc = 0.
+VVBAK                          ZP34                                                                  0043   zp34 = ls_zp34-kwert.
+VVBAK                          ZP34                                                                  0044  else.
+VVBAK                          ZP34                                                                  0045   clear zp34.
+VVBAK                          ZP34                                                                  0046  endif.
+VVBAK                          ZP34                                                                  0047  endif.
+VVBAK                          ZP34                                                                  0048
+VVBAK                          ZP34                                                                  0049  ENDIF.
+VVBAK                          ZP34                                                                  0050
+VVBAK                          ZP34                                                                  0051
+VVBAK                          ZP34                                                                  0052
+VVBAK                          ZP34                                                                  0053  if vbak-VBTYP = 'O'
+VVBAK                          ZP34                                                                  0054  or vbak-VBTYP = 'N'.
+VVBAK                          ZP34                                                                  0055  ZP34 = ZP34 * -1.
+VVBAK                          ZP34                                                                  0056endif.
+VVBAK                          ZQTY_SIGN                                                             0000clear zqty_sign.
+VVBAK                          ZQTY_SIGN                                                             0001zqty_sign = vbap-kwmeng.
+VVBAK                          ZSAM_REQ                                                              0000clear zsam_req.
+VVBAK                          ZSAM_REQ                                                              0001
+VVBAK                          ZSAM_REQ                                                              0002Select single KUNNR from vbpa
+VVBAK                          ZSAM_REQ                                                              0003  into zsam_req
+VVBAK                          ZSAM_REQ                                                              0004  where VBELN = vbak-vbeln
+VVBAK                          ZSAM_REQ                                                              0005  and PARVW = 'YR'.
+VVBAK                          ZSAM_REQ_NAME                                                         0000clear ZSAM_REQ_name.
+VVBAK                          ZSAM_REQ_NAME                                                         0001select single name1 from kna1
+VVBAK                          ZSAM_REQ_NAME                                                         0002into ZSAM_REQ_name
+VVBAK                          ZSAM_REQ_NAME                                                         0003where kunnr = ZSAM_REQ.
+VVBAK                          ZSITEMREP                                                             0000clear zsitemrep.
+VVBAK                          ZSITEMREP                                                             0001select single kunnr from vbpa
+VVBAK                          ZSITEMREP                                                             0002  into zsitemrep
+VVBAK                          ZSITEMREP                                                             0003  where VBELN = vbak-VBELN
+VVBAK                          ZSITEMREP                                                             0004  and POSNR = vbap-POSNR
+VVBAK                          ZSITEMREP                                                             0005  and PARVW = 'ZS'.
+VVBAK                          ZSNAME                                                                0000clear zsname.
+VVBAK                          ZSNAME                                                                0001
+VVBAK                          ZSNAME                                                                0002
+VVBAK                          ZSNAME                                                                0003
+VVBAK                          ZSNAME                                                                0004select single name1 from kna1
+VVBAK                          ZSNAME                                                                0005  into  zsname
+VVBAK                          ZSNAME                                                                0006  where KUNNR  = ZSITEMREP.
+VVBAK                          ZSPL                                                                  0000clear zspl.
+VVBAK                          ZSPL                                                                  0001
+VVBAK                          ZSPL                                                                  0002
+VVBAK                          ZSPL                                                                  0003
+VVBAK                          ZSPL                                                                  0004select single KWERT from PRCD_ELEMENTS
+VVBAK                          ZSPL                                                                  0005  into zSPL
+VVBAK                          ZSPL                                                                  0006  where KNUMV = vbak-knumv
+VVBAK                          ZSPL                                                                  0007  and KPOSN = vbAp-posnr
+VVBAK                          ZSPL                                                                  0008  and KSCHL = 'ZSPL'.
+VVBAK                          ZSPL                                                                  0009
+VVBAK                          ZSPL                                                                  0010
+VVBAK                          ZSPL                                                                  0011
+VVBAK                          ZSPL                                                                  0012
+VVBAK                          ZSPL                                                                  0013  if vbAk-VBTYP = 'K'
+VVBAK                          ZSPL                                                                  0014  or vbAk-VBTYP = 'H'.
+VVBAK                          ZSPL                                                                  0015  zSPL = ZSPL * -1.
+VVBAK                          ZSPL                                                                  0016endif.
+*DBZL
+TDBPA
+VVKORG   X 010017300174C004VBAK-VKORG                                                                                                                                                                                                         0000000000
+*DBPA
+TDBWR
+VVBAK                          VBAK-NETWR                                                            VBAK                          VBAK-WAERK                                                            00060000610000005
+VVBAP                          VBAP-WAVWR                                                            VBAP                          VBAP-WAERK                                                            00056000570000005
+VVBAK                          ATP_QTY                                                               VBAP                          VBAP-VRKME                                                            00054000550000003
+VVBAK                          ZSPL                                                                  KOMK                          KOMK-WAERK                                                            00052000530000005
+VVBAK                          PO_QTY                                                                EKPO                          EKPO-MEINS                                                            00272002730000003
+VVBAP                          VBAP-ZMENG                                                            VBAP                          VBAP-ZIEME                                                            00141001420000003
+VVBAK                          ZCOST_SIGN                                                            VBAP                          VBAP-WAERK                                                            00056000570000005
+VVBAK                          ZMARGIN                                                               VBAP                          VBAP-WAERK                                                            00056000570000005
+VVBAK                          ZQTY_SIGN                                                             VBAP                          VBAP-VRKME                                                            00054000550000003
+VVBAK                          ZNET_SIG                                                              VBAP                          VBAP-WAERK                                                            00056000570000005
+VVBAK                          ZFAD                                                                  KOMK                          KOMK-WAERK                                                            00052000530000005
+VVBAK                          ZCOM                                                                  KOMK                          KOMK-WAERK                                                            00052000530000005
+VVBAK                          CASE_QTY                                                              VBAP                          VBAP-ZIEME                                                            00141001420000003
+VVBAP                          VBAP-MWSBP                                                            VBAP                          VBAP-WAERK                                                            00056000570000005
+VVBAP                          VBAP-NETWR                                                            VBAP                          VBAP-WAERK                                                            00056000570000005
+VVBAK                          ZP34                                                                  KOMK                          KOMK-WAERK                                                            00052000530000005
+VVBAP                          VBAP-KWMENG                                                           VBAP                          VBAP-VRKME                                                            00054000550000003
+VVBAP                          VBAP-KZWI2                                                            VBAP                          VBAP-WAERK                                                            00056000570000005
+VVBAK                          MGN                                                                   VBRK                          VBRK-WAERK                                                            00293002940000005
+VVBAK                          ZNDA                                                                  KOMK                          KOMK-WAERK                                                            00052000530000005
+VVBAK                          ZDPL                                                                  KOMK                          KOMK-WAERK                                                            00052000530000005
+*DBWR
+TDBAR
+VVBAK                          ATP_QTY                                                               FVBAP                          VBAP-ABGRU                                                             X
+VVBAK                          ATP_QTY                                                               FVBAP                          VBAP-LGORT                                                             X
+VVBAK                          ATP_QTY                                                               FVBAP                          VBAP-MATNR                                                             X
+VVBAK                          ATP_QTY                                                               FVBAP                          VBAP-WERKS                                                             X
+VVBAK                          BILLTO                                                                FVBAK                          VBAK-VBELN                                                             X
+VVBAK                          BRAND                                                                 FVBAP                          VBAP-PRODH                                                             X
+VVBAK                          BRANDNAME                                                             FVBAP                          VBAP-PRODH                                                             X
+VVBAK                          BUYERID                                                               FVBAK                          BUYERNAME                                                             FX
+VVBAK                          BUYERID                                                               FVBAK                          VENDOR                                                                FX
+VVBAK                          BUYERID                                                               FVBAP                          VBAP-POSNR
+VVBAK                          BUYERID                                                               FVBAP                          VBAP-VBELN
+VVBAK                          BUYERID                                                               FVBAP                          VBAP-WERKS                                                             X
+VVBAK                          CASE_QTY                                                              FVBAP                          VBAP-KWMENG                                                            X
+VVBAK                          CASE_QTY                                                              FVBAP                          VBAP-MATNR                                                             X
+VVBAK                          CASE_QTY                                                              FVBAP                          VBAP-VRKME                                                             X
+VVBAK                          CONF_DATE                                                             FVBAK                          VBAK-VBELN                                                             X
+VVBAK                          CONF_DATE                                                             FVBAP                          VBAP-POSNR                                                             X
+VVBAK                          CUSTGRP                                                               FVBAK                          VBAK-VBELN                                                             X
+VVBAK                          CUSTGRPTEXT                                                           FVBAK                          CUSTGRP                                                               FX
+VVBAK                          CUSTGRPTEXT                                                           FVBAK                          VBAK-VBELN
+VVBAK                          DRIVERS                                                               FVBAK                          VBAK-VBELN                                                             X
+VVBAK                          ITEMREQDATE                                                           FVBAK                          VBAK-VBELN                                                             X
+VVBAK                          ITEMREQDATE                                                           FVBAP                          VBAP-POSNR                                                             X
+VVBAK                          MGN                                                                   FVBAK                          CASE_QTY                                                              F
+VVBAK                          MGN                                                                   FVBAK                          VBAK-ERDAT
+VVBAK                          MGN                                                                   FVBAK                          VBAK-KNUMV
+VVBAK                          MGN                                                                   FVBAK                          VBAK-VBTYP
+VVBAK                          MGN                                                                   FVBAK                          ZCOST_SIGN                                                            FX
+VVBAK                          MGN                                                                   FVBAK                          ZDPL                                                                  FX
+VVBAK                          MGN                                                                   FVBAK                          ZNDA                                                                  FX
+VVBAK                          MGN                                                                   FVBAK                          ZNET_SIG                                                              FX
+VVBAK                          MGN                                                                   FVBAK                          ZP34                                                                  FX
+VVBAK                          MGN                                                                   FVBAK                          ZQTY_SIGN                                                             F
+VVBAK                          MGN                                                                   FVBAP                          VBAP-KWMENG
+VVBAK                          MGN                                                                   FVBAP                          VBAP-MATNR
+VVBAK                          MGN                                                                   FVBAP                          VBAP-NETWR
+VVBAK                          MGN                                                                   FVBAP                          VBAP-POSNR
+VVBAK                          MGN                                                                   FVBAP                          VBAP-VRKME
+VVBAK                          MGN                                                                   FVBAP                          VBAP-WAVWR
+VVBAK                          OPEN_PO                                                               FVBAK                          OPEN_PO_ITM                                                           FX
+VVBAK                          OPEN_PO                                                               FVBAP                          VBAP-ABGRU                                                             X
+VVBAK                          OPEN_PO                                                               FVBAP                          VBAP-MATNR                                                             X
+VVBAK                          OPEN_PO                                                               FVBAP                          VBAP-WERKS                                                             X
+VVBAK                          PACOMMENTS                                                            FVBAK                          VBAK-VBELN                                                             X
+VVBAK                          PCNAME                                                                FVBAP                          VBAP-PRCTR                                                             X
+VVBAK                          POITEM_DESC                                                           FVBAP                          VBAP-POSEX                                                             X
+VVBAK                          PO_QTY                                                                FVBAK                          OPEN_PO                                                               FX
+VVBAK                          PO_QTY                                                                FVBAK                          OPEN_PO_ITM                                                           FX
+VVBAK                          PO_QTY                                                                FVBAP                          VBAP-ABGRU                                                             X
+VVBAK                          PO_QTY                                                                FVBAP                          VBAP-MATNR
+VVBAK                          PO_QTY                                                                FVBAP                          VBAP-WERKS
+VVBAK                          SALESOFF                                                              FVBAK                          VBAK-VKBUR                                                             X
+VVBAK                          SIZE                                                                  FVBAP                          VBAP-MATNR                                                             X
+VVBAK                          SLDATE                                                                FVBAP                          VBAP-POSNR                                                             X
+VVBAK                          SLDATE                                                                FVBAP                          VBAP-VBELN                                                             X
+VVBAK                          SPECIAL                                                               FVBAK                          VBAK-VBELN                                                             X
+VVBAK                          TEXT_KNA1_COUNC                                                       FKNA1                          KNA1-LAND1                                                             X
+VVBAK                          TEXT_KNA1_COUNC                                                       FKNA1                          KNA1-REGIO                                                             X
+VVBAK                          VENDOR                                                                FVBAP                          VBAP-POSNR                                                             X
+VVBAK                          VENDOR                                                                FVBAP                          VBAP-VBELN                                                             X
+VVBAK                          VENDOR_NAME                                                           FVBAK                          VENDOR                                                                FX
+VVBAK                          VENDOR_NAME                                                           FVBAP                          VBAP-POSNR
+VVBAK                          VENDOR_NAME                                                           FVBAP                          VBAP-VBELN
+VVBAK                          YOURREF                                                               FVBAK                          VBAK-VBELN                                                             X
+VVBAK                          ZCOM                                                                  FVBAK                          VBAK-ERDAT                                                             X
+VVBAK                          ZCOM                                                                  FVBAK                          VBAK-KNUMV                                                             X
+VVBAK                          ZCOM                                                                  FVBAK                          VBAK-VBTYP                                                             X
+VVBAK                          ZCOM                                                                  FVBAP                          VBAP-POSNR                                                             X
+VVBAK                          ZCOST_SIGN                                                            FVBAK                          VBAK-VBTYP                                                             X
+VVBAK                          ZCOST_SIGN                                                            FVBAP                          VBAP-WAVWR                                                             X
+VVBAK                          ZDPL                                                                  FVBAK                          VBAK-KNUMV                                                             X
+VVBAK                          ZDPL                                                                  FVBAK                          VBAK-VBTYP                                                             X
+VVBAK                          ZDPL                                                                  FVBAP                          VBAP-POSNR                                                             X
+VVBAK                          ZFAD                                                                  FVBAK                          VBAK-ERDAT                                                             X
+VVBAK                          ZFAD                                                                  FVBAK                          VBAK-KNUMV                                                             X
+VVBAK                          ZFAD                                                                  FVBAK                          VBAK-VBTYP                                                             X
+VVBAK                          ZFAD                                                                  FVBAP                          VBAP-POSNR                                                             X
+VVBAK                          ZMARGIN                                                               FVBAK                          CASE_QTY                                                              F
+VVBAK                          ZMARGIN                                                               FVBAK                          VBAK-ERDAT
+VVBAK                          ZMARGIN                                                               FVBAK                          VBAK-KNUMV
+VVBAK                          ZMARGIN                                                               FVBAK                          VBAK-VBTYP
+VVBAK                          ZMARGIN                                                               FVBAK                          ZCOST_SIGN                                                            FX
+VVBAK                          ZMARGIN                                                               FVBAK                          ZDPL                                                                  FX
+VVBAK                          ZMARGIN                                                               FVBAK                          ZNDA                                                                  FX
+VVBAK                          ZMARGIN                                                               FVBAK                          ZNET_SIG                                                              FX
+VVBAK                          ZMARGIN                                                               FVBAK                          ZP34                                                                  FX
+VVBAK                          ZMARGIN                                                               FVBAK                          ZQTY_SIGN                                                             F
+VVBAK                          ZMARGIN                                                               FVBAP                          VBAP-KWMENG
+VVBAK                          ZMARGIN                                                               FVBAP                          VBAP-MATNR
+VVBAK                          ZMARGIN                                                               FVBAP                          VBAP-NETWR
+VVBAK                          ZMARGIN                                                               FVBAP                          VBAP-POSNR
+VVBAK                          ZMARGIN                                                               FVBAP                          VBAP-VRKME
+VVBAK                          ZMARGIN                                                               FVBAP                          VBAP-WAVWR
+VVBAK                          ZNDA                                                                  FVBAK                          VBAK-KNUMV                                                             X
+VVBAK                          ZNDA                                                                  FVBAK                          VBAK-VBTYP                                                             X
+VVBAK                          ZNDA                                                                  FVBAP                          VBAP-POSNR                                                             X
+VVBAK                          ZNET_SIG                                                              FVBAK                          CASE_QTY                                                              FX
+VVBAK                          ZNET_SIG                                                              FVBAK                          VBAK-VBTYP                                                             X
+VVBAK                          ZNET_SIG                                                              FVBAK                          ZQTY_SIGN                                                             FX
+VVBAK                          ZNET_SIG                                                              FVBAP                          VBAP-KWMENG
+VVBAK                          ZNET_SIG                                                              FVBAP                          VBAP-MATNR
+VVBAK                          ZNET_SIG                                                              FVBAP                          VBAP-NETWR                                                             X
+VVBAK                          ZNET_SIG                                                              FVBAP                          VBAP-VRKME
+VVBAK                          ZP34                                                                  FVBAK                          VBAK-ERDAT                                                             X
+VVBAK                          ZP34                                                                  FVBAK                          VBAK-KNUMV                                                             X
+VVBAK                          ZP34                                                                  FVBAK                          VBAK-VBTYP                                                             X
+VVBAK                          ZP34                                                                  FVBAP                          VBAP-POSNR                                                             X
+VVBAK                          ZQTY_SIGN                                                             FVBAP                          VBAP-KWMENG                                                            X
+VVBAK                          ZSAM_REQ                                                              FVBAK                          VBAK-VBELN                                                             X
+VVBAK                          ZSAM_REQ_NAME                                                         FVBAK                          VBAK-VBELN
+VVBAK                          ZSAM_REQ_NAME                                                         FVBAK                          ZSAM_REQ                                                              FX
+VVBAK                          ZSITEMREP                                                             FVBAK                          VBAK-VBELN                                                             X
+VVBAK                          ZSITEMREP                                                             FVBAP                          VBAP-POSNR                                                             X
+VVBAK                          ZSNAME                                                                FVBAK                          VBAK-VBELN
+VVBAK                          ZSNAME                                                                FVBAK                          ZSITEMREP                                                             FX
+VVBAK                          ZSNAME                                                                FVBAP                          VBAP-POSNR
+VVBAK                          ZSPL                                                                  FVBAK                          VBAK-KNUMV                                                             X
+VVBAK                          ZSPL                                                                  FVBAK                          VBAK-VBTYP                                                             X
+VVBAK                          ZSPL                                                                  FVBAP                          VBAP-POSNR                                                             X
+*DBAR
+TDBFT
+V                                                                      002910029200000
+VTEXT_VBAP_ROUTE                                                       000970009900000
+VZP34                                                                  000500005100000
+*DBFT
+NMAXSG_TINDX
+V00308
+TSGTEXT
+VE000010000063Order Items
+VE000020000040Sales Document: Header Data
+VE000030000080Sales Document: Header Data
+VE000040000060Sales Document
+VE000050000055Sales Doc.
+VE000060000040Sales Document: Item Data
+VE000070000060Date on Which Record Was Created
+VE000080000055Created on
+VE000090000060Document Date (Date Received/Sent)
+VE000100000055Doc. Date
+VE000110000060Sales Document Type
+VE000120000055SaTy
+VE000130000060Text:Sales Document Type
+VE000140000060Sales Document Type
+VE000150000060Order reason (reason for the business transaction)
+VE000160000055OrdRs
+VE000170000060Text:Order reason (reason for the business transaction)
+VE000180000060Order reason (reason for the business transaction)
+VE000190000060Customer purchase order number
+VE000200000055Purchase order no.
+VE000210000060Sold-to party
+VE000220000055Sold-to pt
+VE000230000060Text:Sold-to party
+VE000240000060Sold-to party
+VE000250000080Sales Item
+VE000260000060Sales Document Item
+VE000270000055Item
+VE000280000060Material Number
+VE000290000055Material
+VE000300000060Text:Material Number
+VE000310000060Material Number
+VE000320000060Material Group
+VE000330000055Matl Group
+VE000340000060Text:Material Group
+VE000350000060Material Group
+VE000360000060Product hierarchy
+VE000370000055Product hierarchy
+VE000380000060Text:Product hierarchy
+VE000390000060Product hierarchy
+VE000400000060Reason for rejection of quotations and sales orders
+VE000410000055Rj
+VE000420000060Text:Reason for rejection of quotations and sales orders
+VE000430000060Reason for rejection of quotations and sales orders
+VE000440000060Subtotal 2 from pricing procedure for condition
+VE000450000055Subtotal 2
+VE000460000060Cumulative Order Quantity in Sales Units
+VE000470000055Order Quantity
+VE000480001055ZP34
+VE000490001030ZP34
+VE000500001060zp34
+VE000510001055zp34
+VE000520000060SD Document Currency
+VE000530000055Curr.
+VE000540000060Sales unit
+VE000550000055SU
+VE000560000060SD Document Currency
+VE000570000055Curr.
+VE000580001060Header Net Value
+VE000590000055Net value
+VE000600000060SD Document Currency
+VE000610000055Curr.
+VE000620000060Sales document item category
+VE000630000055ItCa
+VE000640000060Text:Sales document item category
+VE000650000060Sales document item category
+VE000660000060Entry time
+VE000670000055Time
+VE000680000055Sales Rep
+VE000690000030Sales Rep
+VE000700000055Sales Rep Name
+VE000710000030Sales Rep Name
+VE000720001060Item Net Value
+VE000730000055Net value
+VE000740000060Higher-level item in bill of material structures
+VE000750000055HgLvIt
+VE000760000060Document number of the reference document
+VE000770000055Ref.doc.
+VE000780000060Item number of the reference item
+VE000790000055RefItm
+VE000800001060Header Ref Doc
+VE000810001055Header Ref Doc
+VE000820000060Tax amount in document currency
+VE000830000055Tax amount
+VE000870000060Requested delivery date
+VE000880000055Req.dlv.dt
+VE000890000060Route
+VE000900000055Route
+VE000910000060Text:Route
+VE000920000060Route
+VE000930000060KEG Route
+VE000940000055KEG Route
+VE000950001060Item Route
+VE000960001055Item Route
+VE000970000060Text:Item Route
+VE000980001060Item Route
+VE000990001055Route
+VE001000000060Name of Person who Created the Object
+VE001010000055Created by
+VE001020000060Distribution Channel
+VE001030000055DChl
+VE001040000060Division
+VE001050000055Dv
+VE001060000040Sales Document: Item Status
+VE001070000060Delivery status
+VE001080000055DS
+VE001090000060Text:Delivery status
+VE001100000060Delivery status
+VE001110000060Usage Indicator
+VE001120000055Usage
+VE001130000060Text:Usage Indicator
+VE001140000060Usage Indicator
+VE001150000060Route stop for non KEG
+VE001160000055Route Stop non KEG
+VE001230000060Item Number of the Underlying Purchase Order
+VE001240000055POitem
+VE001250000055Vendor
+VE001260000030Vendor
+VE001270000055Drivers Shipping Instructions
+VE001280000030Drivers Shipping Instructions
+VE001290000055Special Instructions
+VE001300000030Special Instructions
+VE001310000055Confirmed Date
+VE001320000030Confirmed Date
+VE001330000060Profit Center
+VE001340000055Profit Ctr
+VE001350000055Reason for Rtn
+VE001360000030Reason for Rtn
+VE001370000055PC Name
+VE001380000030PC Name
+VE001390000055Case Qty
+VE001400000030Case Qty
+VE001410000060Target quantity UoM
+VE001420000055UoM
+VE001430000060Sales Office
+VE001440000055SOff.
+VE001450000055Sales Office
+VE001460000030Sales Office
+VE001470000060Commission group
+VE001480000055Com
+VE001490000060Text:Commission group
+VE001500000060Commission group
+VE001510000060Sales Organization
+VE001520000055SOrg.
+VE001530000060Text:Sales Organization
+VE001540000060Sales Organization
+VE001550000055Commission $
+VE001560000030Commission $
+VE001570000055Line Item Rqst Date
+VE001580000030Line Item Rqst Date
+VE001590000060Usage Indicator
+VE001600000055Usage
+VE001610000060Text:Usage Indicator
+VE001620000060Usage Indicator
+VE001630000060International Article Number (EAN/UPC)
+VE001640000055EAN/UPC
+VE001650000060Delivery block (document header)
+VE001660000055DlBl
+VE001670000060Text:Delivery block (document header)
+VE001680000060Delivery block (document header)
+VE001690000060Discount on this item
+VE001700000055Discount on this item
+VE001710000060Text:Discount on this item
+VE001720000060Discount on this item
+VE001730000060Sales Organization
+VE001740000030Sales Organization
+VE001750000040General Data in Customer Master
+VE001760000060City
+VE001770000055City
+VE001820000055Cust Group
+VE001830000030Cust Group
+VE001840000060Customer Account Group
+VE001850000055Group
+VE001860000060Text:Customer Account Group
+VE001870000060Customer Account Group
+VE001880000055Your Ref (Inv Ord#)
+VE001890000030Your Ref (Inv Ord#)
+VE001900000055zfad FG$
+VE001910000030zfag fg$
+VE001920000060Material Number Used by Customer
+VE001930000055Customer Material Number
+VE001940000055Bill to (Hdr)
+VE001950000030Bill to (Hdr)
+VE001960000060Short text for sales order item
+VE001970000055Description
+VE001980000060Deal Requested
+VE001990000055Deal Requested
+VE002000000060Sales deal
+VE002010000055Sales deal
+VE002020000060Text:Sales deal
+VE002030000060Sales deal
+VE002040001060Req Deal Suffix
+VE002050001055Req Deal Suffix
+VE002060000060Legacy Deal Number
+VE002070000055Legacy Deal Number
+VE002080001060Qual Deal Suffix
+VE002090001055Qual Deal Suffix
+VE002100000055Vendor Name
+VE002110000030Vendor Name
+VE002120000055Item Req Date
+VE002130000030Item Req Date
+VE002140000055Net Value with Sign
+VE002150000030Net Value with Sign
+VE002160000055Qty w Sign
+VE002170000030Qty w Sign
+VE002180001055Mgn$
+VE002190001030Mgn$
+VE002200000055Cost w Sign
+VE002210000030Cost w Sign
+VE002220000060Postal Code
+VE002230000055PostalCode
+VE002240000055Sample Requester
+VE002250000030Sample Requestre
+VE002260000055Sample Requester Name
+VE002270000030Sample Requester Name
+VE002280000060Billing block in SD document
+VE002290000055BB
+VE002300000060Text:Billing block in SD document
+VE002310000060Billing block in SD document
+VE002320000055PA Comments
+VE002330000030PA Comments
+VE002340000060Shipping Conditions
+VE002350000055SC
+VE002360000060Text:Shipping Conditions
+VE002370000060Shipping Conditions
+VE002380000060Target quantity in sales units
+VE002390000055Target quantity
+VE002400000055Size
+VE002410000030Size
+VE002420000055Brand
+VE002430000030Brand
+VE002440000055Brand Name
+VE002450000030Brand Name
+VE002460000040Sales Document: Business Data
+VE002470000060Ship-to Party's Purchase Order Number
+VE002480000055Ship-to party's purchase order no.
+VE002490000060Plant (Own or External)
+VE002500000055Plnt
+VE002510000060Text:Plant (Own or External)
+VE002520000060Plant (Own or External)
+VE002530000060County Code
+VE002540000055CCd
+VE002550000060Text:County Code
+VE002560000060County Code
+VE002570000040Plant Data for Material
+VE002580000060ABC Indicator
+VE002590000055ABC
+VE002600000060Text:ABC Indicator
+VE002610000060ABC Indicator
+VE002620000055Buyer ID
+VE002630000030Buyer ID
+VE002640000055Buyer Name
+VE002650000030Buyer Name
+VE002660000055Open PO
+VE002670000030Open PO
+VE002680000055PO Item
+VE002690000030PO Item
+VE002700000055PO_QTY
+VE002710000030PO_QTY
+VE002720000060Purchase Order Unit of Measure
+VE002730000055OUn
+VE002740000055Split
+VE002750000030ZSPL
+VE002760000060Purchase order number supplement
+VE002770000055Supp.
+VE002780000060Customer Purchase Order Type
+VE002790000055POtyp
+VE002800000060Text:Customer Purchase Order Type
+VE002810000060Customer Purchase Order Type
+VE002820000055ATP Quantity
+VE002830000030ATP Qty
+VE002840000055ZDPL
+VE002850000030ZDPL
+VE002860000060Cost in Document Currency
+VE002870000055Cost
+VE002880000080Extras
+VE002890000055ZNDA
+VE002900000030ZNDA
+VE002910002055Mgn%
+VE002920002030Mgn%
+VE002930000060SD Document Currency
+VE002940000055Curr.
+VE002950000060Chain Store
+VE002960000055Chain Store
+VE002970000060Customer Group
+VE002980000055CGrp
+VE002990000060Text:Customer Group
+VE003000000060Customer Group
+VE003070000055Cust Grp Name
+VE003080000030Cust Grp
+*SGTEXT
+TDBDP
+*DBDP
+ES            ZORDER_ITEMS                          R
+<QUERY_OBJECT_FILE
